@@ -1,0 +1,48 @@
+{
+  "generation_date": "2026-01-04 13:42:33",
+  "num_lines": 381,
+  "num_time_windows": 21,
+  "total_od_records": 50000,
+  "files_generated": [
+    "lines",
+    "edges",
+    "frequencies",
+    "transfers",
+    "parameters"
+  ],
+  "lines_records": 4698,
+  "lines_columns": [
+    "line_id",
+    "time_window",
+    "total_demand",
+    "cycle_time_hr",
+    "cycle_distance_km",
+    "observed_frequency",
+    "required_vehicles",
+    "min_frequency",
+    "max_frequency"
+  ],
+  "edges_records": 17531,
+  "edges_columns": [
+    "line_id",
+    "edge_id",
+    "stop_from",
+    "stop_to",
+    "time_window",
+    "demand_pass_hr",
+    "travel_time_hr"
+  ],
+  "frequencies_records": 2098,
+  "frequencies_columns": [
+    "line_id",
+    "frequency_level",
+    "vehicles_per_hour"
+  ],
+  "transfers_records": 458,
+  "transfers_columns": [
+    "stop_id",
+    "time_window",
+    "transfer_flow_pass_hr",
+    "avg_transfer_time_hr"
+  ]
+}

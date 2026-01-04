@@ -1,0 +1,3 @@
+"agency_id","agency_name","agency_url","agency_timezone","agency_lang","agency_phone"
+"1","company_i","http://www.cittati.com.br","America/Sao_Paulo","pt",""
+"2","company_ii","http://www.cittati.com.br","America/Sao_Paulo","pt",""

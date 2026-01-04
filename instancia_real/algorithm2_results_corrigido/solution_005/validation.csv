@@ -1,0 +1,5 @@
+constraint,value,limit,violation,status,violations_count
+total_fleet,114536.0,300000.0,0.0,OK,
+emissions,899611.9999999095,1170741.0,0.0,OK,
+unique_frequency,,,,OK,0.0
+fleet_frequency,,,,OK,0.0

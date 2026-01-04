@@ -1,0 +1,76 @@
+====================================================================================================
+RELATÓRIO DE COMPARAÇÃO DE ALGORITMOS
+Resultados carregados das pastas de saída
+====================================================================================================
+
+Data da comparação: 2026-01-04 18:23:18
+
+PASTAS ANALISADAS:
+--------------------------------------------------
+Algoritmo Exato: instancia_real/algorithm2_results_corrigido
+  • Soluções: 6
+  • Tempo: 609.3s
+NSGA-II: instancia_real/nsga2_compatible_results
+  • Soluções: 13
+  • Tempo: 15.0s
+
+COMPARAÇÃO BÁSICA:
+--------------------------------------------------
+
+1. QUANTIDADE DE SOLUÇÕES:
+   Exato: 6
+   NSGA-II: 13
+   Razão (NSGA/Exato): 2.17
+
+2. TEMPO DE EXECUÇÃO:
+   Exato: 609.3s
+   NSGA-II: 15.0s
+   Razão (NSGA/Exato): 0.02
+
+3. QUALIDADE DOS OBJETIVOS:
+
+   SOCIAL:
+     Exato: [58353.3, 58820.5]
+     NSGA-II: [185700.4, 221283.0]
+     Diferença mínima: +127347.1
+     Diferença máxima: +162462.5
+
+   EMISSIONS:
+     Exato: [899380.6, 899861.2]
+     NSGA-II: [846301.0, 860986.0]
+     Diferença mínima: -53079.6
+     Diferença máxima: -38875.2
+
+   COST:
+     Exato: [8491005.0, 14389222.5]
+     NSGA-II: [7573333.5, 7755876.0]
+     Diferença mínima: -917671.5
+     Diferença máxima: -6633346.5
+
+4. MÉTRICAS DE QUALIDADE DA FRONTEIRA:
+   Cobertura C(NSGA,Exato): 0.000
+   Cobertura C(Exato,NSGA): 0.000
+   Distância à fronteira exata:
+     Média: 860786.57, Máxima: 933397.74
+     Mínima: 747083.24, Desvio: 53252.43
+   Hipervolume (relativo):
+     Exato: 3.19e+16, NSGA-II: 1.01e+17
+     Razão (NSGA/Exato): 3.158
+
+5. ESTATÍSTICAS DAS SOLUÇÕES:
+   Ônibus médios:
+     Exato: 140070.0
+     NSGA-II: 89402.2
+
+6. RECOMENDAÇÕES:
+   • NSGA-II foi 40.5x mais rápido que o algoritmo exato
+   • NSGA-II encontrou 2.2x mais soluções que o exato
+   • NSGA-II cobre menos de 30% das soluções exatas
+   • 
+   • RECOMENDAÇÕES DE USO:
+   • • Considere NSGA-II para problemas maiores ou quando tempo é crítico
+   • • NSGA-II oferece mais diversidade de soluções para análise
+
+====================================================================================================
+FIM DO RELATÓRIO
+====================================================================================================

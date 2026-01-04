@@ -1,0 +1,7 @@
+category,metric,value
+count,exact,6.0
+count,nsga,13.0
+count,ratio,2.1666666666666665
+execution_time,exact,609.2734925746918
+execution_time,nsga,15.044897556304932
+execution_time,ratio,0.02469317595408199
